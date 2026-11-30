@@ -760,13 +760,13 @@ function dlab(d){var x=new Date(d+'T00:00:00');return DOW[x.getDay()]+' '+x.getD
 <script>
 /* Typefully tab. Live via the mcp capability (Typefully connector, list_drafts). Falls back to the snapshot below when the connector is not available in this view. */
 (function(){
-var SERVER='Typefully',SET=311033,SNAP_DATE='25 Nov 2026';
+var SERVER='Typefully',SET=311033,SNAP_DATE='30 Nov 2026';
 /* snapshot rows: [id, title, scheduled UTC or null, status (draft|scheduled|published), flags: l=LinkedIn x=X t=Threads s=Substack, tags: sx=scheduled-on-x nr=needs-review ap=approved, published url or ''] */
 var SNAP=[
 [11527861, "N1-1 LinkedIn - the optimizer (Newsletter 1)", "2026-11-17T08:00:00Z", "published", "l", "", "https://www.linkedin.com/feed/update/urn:li:share:7528366593433587713"],
 [11527860, "OI-3 LinkedIn - Brooks: the goal that feels flat", "2026-11-19T08:00:00Z", "published", "l", "", "https://www.linkedin.com/feed/update/urn:li:share:7529091369789800448"],
 [11527862, "N1-2 LinkedIn - why a diary (Newsletter 1)", "2026-11-24T08:00:00Z", "published", "l", "", "https://www.linkedin.com/feed/update/urn:li:share:7530903306450411520"],
-[11527858, "OI-1 LinkedIn - Brooks: happiness is a meal", "2026-11-26T08:00:00Z", "scheduled", "l", "", ""],
+[11527858, "OI-1 LinkedIn - Brooks: happiness is a meal", "2026-11-26T08:00:00Z", "published", "l", "", "https://www.linkedin.com/feed/update/urn:li:share:7531628082437181441"],
 [11527859, "OI-2 LinkedIn - Brooks: pleasure vs enjoyment", "2026-12-01T08:00:00Z", "scheduled", "l", "", ""],
 [11689171, "N1-4 LinkedIn - i shipped it imperfect (Newsletter 1)", "2026-12-03T08:00:00Z", "scheduled", "l", "", ""],
 [11689170, "N1-3 LinkedIn - the online life is easy to fake (Newsletter 1)", "2026-12-08T08:00:00Z", "scheduled", "l", "", ""],
@@ -782,7 +782,7 @@ var SNAP=[
 [11915068, "OI-2 standalone a (X + Threads) - beach house, status or family", null, "draft", "xts", "sx", ""],
 [11915067, "OI-1 standalone b (X + Threads) - pleasure is the quick hit", null, "draft", "xts", "sx", ""],
 [11915066, "OI-1 standalone a (X + Threads) - happiness works like a meal", null, "draft", "xts", "sx", ""],
-[11915060, "N1-4 standalone b (X + Threads) - polish vs share", null, "draft", "xts", "", ""],
+[11915060, "N1-4 standalone b (X + Threads) - polish vs share", null, "draft", "xts", "ap", ""],
 [11915059, "N1-4 standalone a (X + Threads) - days into weeks into months", null, "draft", "xts", "", ""],
 [11915058, "N1-3 standalone b (X + Threads) - Wayne Dyer on perception", null, "draft", "xts", "sx", ""],
 [11915057, "N1-3 standalone a (X + Threads) - the online life is easy to fake", null, "draft", "xts", "sx", ""],
@@ -794,12 +794,12 @@ var SNAP=[
 [11915048, "OI-3 X+Threads thread - Brooks: the goal that feels empty", null, "draft", "xt", "sx", ""],
 [11915047, "OI-2 X+Threads thread - Brooks: pleasure vs enjoyment (travelling for the post or the soul)", null, "draft", "xt", "sx", ""],
 [11915044, "OI-1 X+Threads thread - Brooks: happiness is a meal", null, "draft", "xt", "sx", ""],
-[11915042, "N1-4 X+Threads thread - i shipped it imperfect (back and forth on your idea)", null, "draft", "xt", "", ""],
+[11915042, "N1-4 X+Threads thread - i shipped it imperfect (back and forth on your idea)", null, "draft", "xt", "ap", ""],
 [11915041, "N1-3 X+Threads thread - the online life is easy to fake (business class)", null, "draft", "xt", "sx", ""],
 [11915040, "N1-2 X+Threads thread - why a diary (musician to Dreamer's Diary)", null, "draft", "xt", "sx", ""],
-[11915032, "N1-1 X+Threads thread - the optimizer (flight, $1,400)", null, "draft", "xt", "", ""],
+[11915032, "N1-1 X+Threads thread - the optimizer (flight, $1,400)", null, "draft", "xt", "ap", ""],
 [11689172, "N1-5 LinkedIn - the unpolished version (Newsletter 1)", null, "draft", "l", "nr", ""],
-[9329185, "(untitled) Most people creating a dream life, focus on optimising their mindset...", null, "draft", "xt", "", ""],
+[9329185, "(untitled) Most people creating a dream life, focus on optimising their mindset...", null, "draft", "xt", "ap", ""],
 [9328202, "(Typefully template) sample draft", null, "draft", "x", "", ""],
 [11915587, "Brian Tracy 4/5 - YouTube share: Daily Habits of Successful People", null, "draft", "x", "sx", ""],
 [11918699, "N1-5 standalone b (X + Threads) - ex-musician, did everything right, free diary", null, "draft", "xt", "nr", ""],
@@ -810,7 +810,10 @@ var SNAP=[
 [11526641, "Brooks standalone B (day 2)", "2026-10-30T11:00:00Z", "published", "xts", "", "https://x.com/TristanGr3goire/status/2116138363740930316"],
 [11526639, "Brooks macronutrients - THREAD (X + Threads)", "2026-10-29T16:00:00Z", "published", "xts", "", "https://x.com/TristanGr3goire/status/2115836584373465293"],
 [11526640, "Brooks standalone A (day 0)", "2026-10-29T11:00:00Z", "published", "xts", "", "https://x.com/TristanGr3goire/status/2115760861751173133"],
-[11526642, "Brooks standalone C (day 4)", null, "published", "xts", "", "https://x.com/TristanGr3goire/status/2115263508501999921"]
+[11526642, "Brooks standalone C (day 4)", null, "published", "xts", "", "https://x.com/TristanGr3goire/status/2115263508501999921"],
+[9427053, "I followed these 8 identity shifts and became unrecognisable in 6 months", "2026-06-09T10:00:00Z", "published", "xt", "", "https://x.com/TristanGr3goire/status/2064286642954027276"],
+[9328952, "You think you're eating well. 10 healthy foods", "2026-06-03T10:00:00Z", "published", "xt", "", "https://x.com/TristanGr3goire/status/2062112137812816251"],
+[9328211, "Almost half of 2026 is already gone: 25 boring things", "2026-06-01T15:00:00Z", "published", "x", "", "https://x.com/TristanGr3goire/status/2061463046586003842"]
 ];
 function $(id){return document.getElementById(id)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
